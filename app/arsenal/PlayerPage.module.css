@@ -1,3 +1,4 @@
+/* created because I can't get tailwind to work and styled-components don't work for server-side components */
 .pageWrapper {
   display: flex;
   flex-direction: column;
